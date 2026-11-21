@@ -1,7 +1,7 @@
 <!-- prettier-ignore-start -->
 # Game Development Jobs — 2026
 
-<sub><small>Last updated: Nov 20, 2026 at 20:06 UTC</small></sub>
+<sub><small>Last updated: Nov 21, 2026 at 19:09 UTC</small></sub>
 
 Daily game development jobs curated by Jobs in Games.
 Updated daily by [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs).
@@ -12,6 +12,10 @@ Visit [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&
 
 | Company | Position | Location | Workplace | Type | Date |
 | ------- | -------- | -------- | --------- | ---- | ---- |
+| **[Scopely](https://jobsingames.com/jobs/scopely-community-manager-be82cfc8?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Community Manager](https://jobsingames.com/jobs/scopely-community-manager-be82cfc8?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | ES - Barcelona, Spain | On Site | Full Time | Nov 21 |
+| **[PlayStation](https://jobsingames.com/jobs/playstation-accounts-payable-and-expense-operations-analyst-contractor-b0fa6da5?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Accounts Payable & Expense Operations Analyst (Contractor)](https://jobsingames.com/jobs/playstation-accounts-payable-and-expense-operations-analyst-contractor-b0fa6da5?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | United States, San Mateo, CA | On Site | Contract | Nov 20 |
+| **[Scopely](https://jobsingames.com/jobs/scopely-senior-support-specialist-f8342d95?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Senior Support Specialist](https://jobsingames.com/jobs/scopely-senior-support-specialist-f8342d95?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | ES - Barcelona, Spain | On Site | Full Time | Nov 20 |
+| **[Zynga](https://jobsingames.com/jobs/zynga-lead-artist-20b27edf?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Lead Artist](https://jobsingames.com/jobs/zynga-lead-artist-20b27edf?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | Bengaluru, India | On Site | Full Time | Nov 20 |
 | **[Zynga](https://jobsingames.com/jobs/zynga-lead-producer-09d20a6e?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Lead Producer](https://jobsingames.com/jobs/zynga-lead-producer-09d20a6e?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | Bengaluru, India | On Site | Full Time | Nov 20 |
 | **[Scopely](https://jobsingames.com/jobs/scopely-senior-anticheat-engineer-8d15cf39?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Senior Anticheat Engineer](https://jobsingames.com/jobs/scopely-senior-anticheat-engineer-8d15cf39?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | JP - Tokyo, Japan | On Site | Full Time | Nov 20 |
 | **[Discord](https://jobsingames.com/jobs/discord-account-executive-media-and-entertainment-eab3e706?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Account Executive, Media & Entertainment](https://jobsingames.com/jobs/discord-account-executive-media-and-entertainment-eab3e706?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | Los Angeles Metropolitan Area or New York City Metropolitan Area | On Site | Full Time | Nov 20 |
@@ -58,10 +62,6 @@ Visit [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&
 | **[PlayStation](https://jobsingames.com/jobs/playstation-financial-accountant-pricing-and-ca-support-6m-ftc-583dd840?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Financial Accountant – Pricing & CA Support (6m FTC)](https://jobsingames.com/jobs/playstation-financial-accountant-pricing-and-ca-support-6m-ftc-583dd840?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | United Kingdom, London | On Site | Full Time | Nov 16 |
 | **[2K](https://jobsingames.com/jobs/2k-senior-technical-ui-designer-3c8b99e4?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Senior Technical UI Designer](https://jobsingames.com/jobs/2k-senior-technical-ui-designer-3c8b99e4?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | San Mateo, California, United States | On Site | Full Time | Nov 14 |
 | **[2K](https://jobsingames.com/jobs/2k-art-director-1ba48afe?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Art Director](https://jobsingames.com/jobs/2k-art-director-1ba48afe?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | San Mateo, California, United States | On Site | Full Time | Nov 14 |
-| **[PlayStation](https://jobsingames.com/jobs/playstation-manager-corporate-development-and-finance-c8fc2e4f?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Manager, Corporate Development & Finance](https://jobsingames.com/jobs/playstation-manager-corporate-development-and-finance-c8fc2e4f?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | United States, San Mateo, CA | On Site | Full Time | Nov 14 |
-| **[Scopely](https://jobsingames.com/jobs/scopely-principal-technical-designer-9a5b5723?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Principal Technical Designer](https://jobsingames.com/jobs/scopely-principal-technical-designer-9a5b5723?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | US - United States | On Site | Full Time | Nov 13 |
-| **[Scopely](https://jobsingames.com/jobs/scopely-senior-technical-artist-unannounced-project-e7554640?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Senior Technical Artist - Unannounced Project](https://jobsingames.com/jobs/scopely-senior-technical-artist-unannounced-project-e7554640?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | ES - Barcelona, Spain | On Site | Full Time | Nov 13 |
-| **[Scopely](https://jobsingames.com/jobs/scopely-senior-server-engineer-performance-4ac3fceb?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Senior Server Engineer - Performance](https://jobsingames.com/jobs/scopely-senior-server-engineer-performance-4ac3fceb?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | GB - United Kingdom | On Site | Full Time | Nov 13 |
 
 ---
 
@@ -70,7 +70,7 @@ _Note: Stats are based on the current generated GitHub snapshot._
 
 ## Archive
 
-- [2026-11-20 archive](archive/2026-11-20.md)
+- [2026-11-21 archive](archive/2026-11-21.md)
 
 ## About This Repository
 
