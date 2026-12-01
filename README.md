@@ -1,7 +1,7 @@
 <!-- prettier-ignore-start -->
 # Game Development Jobs — 2026
 
-<sub><small>Last updated: Nov 29, 2026 at 20:27 UTC</small></sub>
+<sub><small>Last updated: Dec 1, 2026 at 01:53 UTC</small></sub>
 
 Daily game development jobs curated by Jobs in Games.
 Updated daily by [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs).
@@ -12,6 +12,7 @@ Visit [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&
 
 | Company | Position | Location | Workplace | Type | Date |
 | ------- | -------- | -------- | --------- | ---- | ---- |
+| **[Zynga](https://jobsingames.com/jobs/zynga-senior-technical-artist-9cf1a125?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Senior Technical Artist](https://jobsingames.com/jobs/zynga-senior-technical-artist-9cf1a125?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | Bengaluru, India | On Site | Full Time | Nov 30 |
 | **[Zynga](https://jobsingames.com/jobs/zynga-senior-ua-manager-naturalmotion-games-e36f9da4?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Senior UA Manager - NaturalMotion Games](https://jobsingames.com/jobs/zynga-senior-ua-manager-naturalmotion-games-e36f9da4?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | London, UK | On Site | Full Time | Nov 27 |
 | **[PlayStation](https://jobsingames.com/jobs/playstation-playstation-6eab9c7b?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[PlayStation オンラインサービス ソーシャル機能サーバー開発ソフトウェアエンジニア](https://jobsingames.com/jobs/playstation-playstation-6eab9c7b?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | Japan, Tokyo | On Site | Full Time | Nov 27 |
 | **[Scopely](https://jobsingames.com/jobs/scopely-game-analyst-product-strategy-19a48e0a?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Game Analyst, Product Strategy](https://jobsingames.com/jobs/scopely-game-analyst-product-strategy-19a48e0a?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | ES - Barcelona, Spain | On Site | Full Time | Nov 26 |
@@ -61,7 +62,6 @@ Visit [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&
 | **[Zynga](https://jobsingames.com/jobs/zynga-senior-producer-e306cd03?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Senior Producer](https://jobsingames.com/jobs/zynga-senior-producer-e306cd03?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | Bengaluru, India | On Site | Full Time | Nov 19 |
 | **[Zynga](https://jobsingames.com/jobs/zynga-principal-software-engineer-9eae8cc2?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Principal Software Engineer](https://jobsingames.com/jobs/zynga-principal-software-engineer-9eae8cc2?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | Bengaluru, India | On Site | Full Time | Nov 19 |
 | **[Scopely](https://jobsingames.com/jobs/scopely-senior-game-producer-wwe-champions-990c5e8b?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Senior Game Producer - WWE Champions](https://jobsingames.com/jobs/scopely-senior-game-producer-wwe-champions-990c5e8b?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | IN - Bangalore, India | On Site | Full Time | Nov 19 |
-| **[Riot Games](https://jobsingames.com/jobs/riot-games-live-broadcast-producer-ii-cad60526?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | **[Live Broadcast Producer II](https://jobsingames.com/jobs/riot-games-live-broadcast-producer-ii-cad60526?utm_source=github&utm_medium=repo&utm_campaign=github-game-dev-jobs)** | Los Angeles, USA | On Site | Full Time | Nov 18 |
 
 ---
 
@@ -70,7 +70,7 @@ _Note: Stats are based on the current generated GitHub snapshot._
 
 ## Archive
 
-- [2026-11-29 archive](archive/2026-11-29.md)
+- [2026-12-01 archive](archive/2026-12-01.md)
 
 ## About This Repository
 
